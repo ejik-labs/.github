@@ -1,4 +1,4 @@
-<h1 align="center">🦔 Ejik Labs</h1>
+<h1 align="center">Ejik Labs</h1>
 
 <p align="center">
   <strong>Программы · Автоматизация · Цифровые медиа · Музыка</strong>
